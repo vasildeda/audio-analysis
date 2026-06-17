@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# generated artifacts — tracked in models/ and data/ but not audio files
+data/*.wav
+data/*.mp3
+data/*.aiff
+data/*.flac
+models/*.npy
+models/*.pkl
+
+.idea/

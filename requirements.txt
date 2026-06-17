@@ -1,0 +1,21 @@
+# Core
+numpy
+scipy
+librosa
+soundfile
+
+# ML
+scikit-learn
+joblib
+
+# Visualization
+matplotlib
+umap-learn
+
+# Notebooks
+jupyterlab
+pandas
+
+# Notebook 05 only — heavy, install separately if needed
+# torch
+# transformers
