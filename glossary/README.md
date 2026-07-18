@@ -7,6 +7,7 @@ Reference documents for concepts used in this project. Each file has a brief sum
 - [MFCC](MFCC.md) — compact spectral shape descriptor, 13 dims, speech/audio standard
 - [Mel Spectrogram](Mel_Spectrogram.md) — energy across mel-scale frequency bands over time, 64 dims
 - [Chroma](Chroma.md) — distribution across 12 pitch classes, captures harmonic content, 12 dims
+- [DCT](DCT.md) — decorrelating cosine transform used inside MFCC to compress filterbank energies into leading coefficients
 
 ## Dimensionality Reduction
 
